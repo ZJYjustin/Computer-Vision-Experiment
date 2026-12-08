@@ -1,8 +1,6 @@
 # 实验六：Inception 网络与迁移学习
 
-姓名：________　学号：________　班级：________
 
-> 分步骤实验代码见 [code.ipynb](code.ipynb)，本次实测指标见 [metrics.json](result/20261208-103544-936248/metrics.json)。
 
 ## 一、实验目的
 
@@ -22,9 +20,7 @@ python -m pip install numpy matplotlib jupyterlab
 python -m jupyterlab
 ```
 
-需要 CPU 版时，第一条命令的地址可改为 `https://download.pytorch.org/whl/cpu`。其他 GPU 环境可按 [PyTorch 官方安装说明](https://pytorch.org/get-started/locally/)选择相应版本。打开 `6th.exp/code.ipynb`，选择安装依赖的 Python 内核，执行 **Restart Kernel and Run All Cells**。
 
-首次运行下载 Fashion-MNIST 和约 104 MB 的官方预训练权重，需要保持网络可用。数据缓存在 `6th.exp/data/`，模型权重使用 PyTorch 默认缓存。每次运行生成独立的 `result/时间戳/` 批次。完整的 299×299 Inception 训练建议使用 GPU。
 
 ### 2. 数据集与预处理
 
@@ -123,7 +119,7 @@ Fashion-MNIST 原始训练集含 60,000 张图像，测试集含 10,000 张图�
 
 ### 3. 结果复查
 
-完整环境、超参数、逐轮数据和最终混淆矩阵见 [metrics.json](result/20261208-103544-936248/metrics.json)。本次验证已完成两组各 10 轮训练，核对每组混淆矩阵总数为 1,000，分类头输出为 10 维，并检查报告图片与本地链接。
+完整环境、超参数、逐轮数据和最终混淆矩阵见 [metrics.json](result/20261208-103544-936248/metrics.json)。本次验证已完成两组各 10 轮训练，核对每组混淆矩阵总数为 1,000，分类头输出为 10 维。
 
 ## 四、实验心得与总结
 
@@ -131,4 +127,4 @@ Fashion-MNIST 原始训练集含 60,000 张图像，测试集含 10,000 张图�
 
 代码整理过程中，输入归一化、训练与评估模式、辅助分类分支和平均损失的统计方式都影响实验能否被准确复现。保留子集索引、逐轮记录和环境信息，有助于之后重新训练并核对结果。
 
-参考资料见[课程实验六文档](https://github.com/Guyudong1/CV_exp/blob/main/6th.exp/README.md)、[课程对比代码](https://github.com/Guyudong1/CV_exp/blob/main/6th.exp/code2.ipynb)和[torchvision 官方模型文档](https://docs.pytorch.org/vision/stable/models/generated/torchvision.models.inception_v3.html)。
+
